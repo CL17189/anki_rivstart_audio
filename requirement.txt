@@ -1,0 +1,4 @@
+edge-tts>=0.30.0
+tqdm>=4.66.0
+genanki>=0.13.0
+requests>=2.31.0
